@@ -8,53 +8,68 @@ Source: [makingsense.com/case-remote-legal.html](https://makingsense.com/case-re
 
 ## Overview
 
-When COVID-19 disrupted the legal industry, Remote Legal needed to rethink how depositions were conducted. Backed by new private equity investment, the company partnered with Making Sense to design and build a digital platform that recreated the in-person experience online, enabling secure, seamless, and fully remote proceedings.
+When COVID-19 disrupted the legal industry, Remote Legal needed to rethink how depositions were conducted. Backed by new private equity investment, the company partnered with our team to design and build a digital platform that re-created the in-person experience online, enabling secure, seamless, and fully remote proceedings.
+
+We helped transform Remote Legal into a tech-enabled company ready to scale. The new platform streamlined operations, unlocked new revenue opportunities, and set the foundation for expansion across the U.S. and long-term growth.
 
 **Key metrics**
 
-- 100% digital transformation
-- 30% faster deposition setup
-- Nationwide reach (1 → 50 states)
+- **100%** digital transformation
+- **30%** faster to set up a deposition
+- **1 to 50** nationwide reach
 
 ## About Remote Legal
 
-Remote Legal is New York's leader in stenographic court reporting. The company combines experienced court reporters with a forward-thinking approach. Focused on accuracy and professionalism, Remote Legal serves law firms across the U.S.
+Remote Legal is New York's leader in stenographic court reporting. Combining experienced court reporters with a forward-thinking approach, the company had already begun exploring remote proceedings before the pandemic accelerated the shift.
 
-## Challenge
+Focused on accuracy and professionalism, Remote Legal serves law firms across the U.S. and recognized early on the potential of technology to make depositions more efficient and accessible.
 
-When COVID-19 hit, the company's business model was suddenly at risk as in-person depositions became impossible. With fresh PE investment and a vision to scale, Remote Legal needed to:
+## The starting point
+
+Before partnering with Making Sense, Remote Legal operated through a mix of traditional and partially online processes. When COVID-19 hit, the company's business model was suddenly at risk as in-person depositions became impossible, and the industry needed new ways to operate.
+
+With fresh private equity investment and a vision to scale, Remote Legal needed to:
 
 - Transition from traditional operations to a fully digital model
-- Strengthen efficiency, security, and the deposition experience
+- Strengthen efficiency, security, and the overall deposition experience
 - Build a scalable technology foundation to support nationwide expansion
 
-## Solution
+## The goal
 
-After comprehensive discovery, Making Sense defined the product vision, roadmap, and MVP priorities. In nine months, the initial idea was transformed into a fully functional platform that recreated the in-person deposition experience online.
+> Redefining the deposition experience.
 
-Key initiatives:
+Our goal was to help Remote Legal evolve from a traditional court reporting firm into a fully tech-enabled organization. By developing a secure digital platform tailored to the legal industry, we aimed to modernize operations, streamline the deposition process, and create a scalable foundation for future growth.
 
-- Business and UX workshops to define personas, success metrics, and feature priorities
-- Secure platform with video conferencing, real-time transcription, and exhibit-sharing tools
-- Nine-month MVP roadmap with clear milestones and post-launch scalability planning
-- World-class privacy and encryption standards to meet legal compliance requirements
-- Flexible architecture ready to support future product evolution
+## What we did
 
-**Tech stack**
+After a comprehensive discovery process, we defined Remote Legal's product vision, roadmap, and MVP priorities. Working closely with leadership and investors, we focused on balancing speed, scalability, and security to bring the concept to life quickly.
 
-- Frontend: React web application
-- Video & conferencing: Twilio WebRTC for videoconferencing and recording
-- Speech recognition: Azure Cognitive Services for real-time speech-to-text
-- Backend: .NET Core with MySQL database cluster
-- Infrastructure: AWS Fargate, SQS, Lambda, FFmpeg for transcoding
-- QA: Manual exploratory, automated regression (Selenium), load testing (TestRTC, JMeter)
+In just nine months, we transformed the initial idea into a fully functional platform that re-created the in-person deposition experience online.
+
+**Key initiatives**
+
+- Conducting business and UX workshops to define user personas, success metrics, and feature priorities
+- Designing a secure and intuitive platform with video conferencing, real-time transcription, and exhibit-sharing tools
+- Establishing a nine-month MVP roadmap with clear milestones and post-launch scalability planning
+- Ensuring world-class privacy and encryption standards to meet legal compliance requirements
+- Building a flexible architecture ready to support future product evolution
+
+## The tech stack
+
+To deliver a seamless and secure deposition experience, we built a cloud-based architecture designed for high performance, scalability, and compliance with legal standards. The web app was developed in React, integrating Twilio for WebRTC videoconferencing and recording, and Azure Cognitive Services for real-time speech-to-text transcription. On the backend, we used .NET Core with a MySQL database cluster hosted on AWS Fargate, supported by a media post-processing pipeline using SQS queues, Lambda functions, and FFmpeg for transcoding. Continuous integration was managed through CodeBuild.
+
+For Quality Assurance, we combined manual exploratory testing with automated regression tests using Selenium, and conducted load and performance testing through TestRTC and JMeter to ensure platform stability under real-world conditions.
+
+**Tech stack:** React, Twilio (WebRTC), Azure Cognitive Services, .NET Core, MySQL, AWS Fargate, SQS, Lambda, FFmpeg, CodeBuild, Selenium, TestRTC, JMeter.
 
 ## Results
 
-- **100% digital transformation** — fully tech-enabled depositions online.
-- **30% faster setup** — streamlined pre-deposition processes.
-- **Nationwide reach** — scaled across all 50 states.
-- **Future-ready foundation** — flexible architecture for continued innovation.
+From traditional court reporting to nationwide scale. Remote Legal's new platform reshaped how depositions take place, bridging the gap between technology and the traditional legal process. The solution not only ensured business continuity during a critical moment but also unlocked new ways to operate, scale, and grow.
+
+- Remote Legal evolved into a **fully tech-enabled company** capable of conducting depositions entirely online.
+- The new platform **streamlined pre-deposition processes** and reduced time to start each session.
+- The solution **scaled across all 50 states**, opening new markets and growth opportunities.
+- A **flexible architecture** prepared the company for continued innovation and feature expansion.
 
 ## Testimonial
 

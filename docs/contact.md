@@ -1,18 +1,20 @@
 # Contact Making Sense
 
+> Let's connect!
+
 Source: [makingsense.com/contact-us.html](https://makingsense.com/contact-us.html)
 
 ---
 
-## Let's build something great together
+## Tell us about your next challenge
 
-Tell us about your next challenge. We're here to help you achieve your goals and create value together.
+We're here to help you achieve your goals and create value together.
 
 ## Get in touch
 
 - **Email:** [hello@makingsense.com](mailto:hello@makingsense.com)
 - **Contact form:** <https://makingsense.com/contact-us.html>
-- **Schedule a meeting:** book a 30-minute call with our experts via the contact page.
+- **Schedule a meeting:** looking for a more direct connection? Book a 30-minute call with our experts at <https://meetings.hubspot.com/marcelo-spezia> for personalized insights tailored to your business needs.
 
 ## Our locations
 

@@ -6,48 +6,79 @@ Source: [makingsense.com/case-esquire.html](https://makingsense.com/case-esquire
 
 ---
 
+## Overview
+
+We partnered with Esquire Depositions, a Gridiron Capital portfolio company, to support its dual growth strategy (organic expansion and acquisitions) while streamlining operations and optimizing workforce efficiency.
+
+Our solution delivered a scalable system that unified acquisitions, improved decision-making, and enhanced client experience, ultimately driving a 10% increase in enterprise value.
+
+**Key metrics**
+
+- **10%** boost in enterprise value
+- **100%** centralized data
+- **40%** workforce efficiency gains
+
 ## About Esquire Depositions
 
-Esquire Depositions is a U.S.-based leader in legal deposition services and part of Gridiron Capital's portfolio. The company provides deposition management support to law firms across the nation.
+Esquire Depositions is a U.S.-based leader in legal deposition services and part of Gridiron Capital's portfolio. The company is recognized for its reliability and nationwide presence, playing a key role in supporting law firms with deposition management.
 
-## Challenge
+At a decisive growth stage, Esquire needed technology-driven solutions to integrate acquisitions seamlessly, improve efficiency, and meet rising demand without increasing headcount.
 
-At a growth stage, Esquire faced obstacles limiting expansion potential:
+## The starting point
 
-- Reactive processes created during the pandemic
-- Heavy dependence on a small group of key employees
-- Complex, time-intensive manual workflows
-- Limited system integration and scalability
-- Need to integrate acquisitions seamlessly
-- Pressure to stay competitive in legal tech
-- Outdated user experience on existing platforms
+Before partnering with Making Sense, Esquire faced several obstacles that limited its growth potential. The pandemic created reactive processes, workforce expansion was not an option, and client service requests needed to be faster and simpler. Esquire needed to:
 
-The company needed to establish clear priorities for operational improvements while reducing headcount pressure and accelerating client service delivery.
+- Establish clear priorities for operational improvements
+- Reduce dependence on a small group of key employees
+- Streamline the process for requesting services
+- Eliminate time-intensive manual workflows
+- Connect systems to enable scalability and integrations
+- Stay competitive in an evolving legal tech landscape
+- Enhance the user experience of its platform
 
-## Solution
+## The goal
 
-A comprehensive digital transformation combining technology modernization with process redesign.
+> Driving growth through scalable, centralized operations.
+
+Our goal was to build a platform that unified processes and data, enabling Esquire to streamline operations, integrate acquisitions, and make faster decisions, boosting efficiency and business value.
+
+## What we did
+
+We began by aligning priorities with measurable KPIs to ensure every initiative addressed real business needs. Security of data access and long-term scalability were central considerations. From the start, the focus was on building a platform that could unify acquisitions, streamline workflows, and enhance decision-making speed.
+
+To achieve this, we combined technology modernization with process redesign. We implemented a centralized data architecture as a single source of truth, introduced AI-driven automation to eliminate time-consuming manual workflows, and created a scalable infrastructure to support national growth. At the same time, we optimized workforce integration during a major acquisition, ensuring cultural continuity and reducing attrition.
 
 **Key initiatives**
 
-- Centralized data architecture as a single source of truth
-- AI-driven automation to eliminate repetitive tasks
-- Scalable technology infrastructure for national growth
-- Workforce management improvements for scheduling
-- NetSuite ERP enhancements
-- Real-time data synchronization
-- Standardized cross-team collaboration processes
+- Centralized data architecture for consistent, real-time access
+- AI-driven automation to reduce repetitive tasks and improve morale
+- Scalable technology infrastructure enabling seamless acquisitions
+- Workforce management improvements for scheduling and availability
+- Optimized workforce integration for new employees
+- Enhancements to NetSuite ERP for flexibility and user experience
+- Real-time data synchronization to prevent overlaps and delays
+- Standardized processes to strengthen collaboration across teams
+- Data mapping optimization for faster, more reliable information access
+
+## The tech stack
+
+To support Esquire's digital transformation, we provided end-to-end services covering Discovery, UX design, UX development, Back End, Front End, and QA. This comprehensive approach ensured that every stage, from research and design to build and testing, was aligned with business goals and delivered to high quality standards.
+
+The platform was built on a robust, scalable architecture designed to centralize data, enable automation, and integrate acquisitions smoothly. Our choice of technologies reflected the need for performance, flexibility, and long-term maintainability.
 
 **Tech stack:** JavaScript, ReactJS, TypeScript, Node.js, NestJS, PostgreSQL, AWS, NetSuite.
 
 ## Results
 
-- **40% workforce efficiency gains** through streamlined workflows and reduced bottlenecks
-- **10% boost in enterprise value**, demonstrating strong growth potential
-- **100% centralized data management** enabling better decision-making
-- Improved client experience with simplified service requests
-- Future-ready infrastructure for acquisition integration
-- Enhanced employee engagement through automation of repetitive work
+Scaling efficiency and enterprise value. The new platform transformed Esquire's operations, enabling the company to grow efficiently while integrating acquisitions and improving client service. By combining automation with centralized processes, Esquire gained measurable business value and long-term scalability.
+
+- Streamlined workflows reduced bottlenecks, cut costs, and enabled faster service delivery.
+- Efficiency gains and scalable operations demonstrated strong growth potential to investors.
+- Unified systems eliminated inconsistencies, improved decision-making, and strengthened collaboration.
+- Simplified service requests and faster turnaround times increased satisfaction and retention.
+- Scalable infrastructure positioned Esquire to integrate acquisitions smoothly and expand into new markets.
+- Automation reduced repetitive work, freeing staff for higher-value tasks and improving morale.
+- Operational readiness and valuation uplift helped attract new investments and secure strategic partnerships.
 
 ---
 

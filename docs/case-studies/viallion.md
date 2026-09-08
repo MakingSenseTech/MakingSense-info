@@ -1,4 +1,6 @@
-# Viallion — Redefining Trading with AI Automation
+# Viallion — Accelerating Time to Market for Trading Innovation
+
+![Viallion Tech logo](../../assets/case-studies/viallion.svg)
 
 Source: [makingsense.com/case-viallion.html](https://makingsense.com/case-viallion.html)
 
@@ -6,50 +8,59 @@ Source: [makingsense.com/case-viallion.html](https://makingsense.com/case-vialli
 
 ## Overview
 
-Making Sense developed Viallion to transform manual trading strategies into intelligent, data-driven workflows through AI-powered automation.
+In a new engagement with Viallion, we redesigned key parts of the engineering workflow behind its systematic trading platform around Claude Code. Since Making Sense had originally developed the platform, the work started from deep product and technical context, allowing us to identify where AI-assisted development would have the greatest impact on delivery, validation, and release.
+
+The result: faster delivery, daily deployments, and independent AI-assisted development.
 
 ## About Viallion
 
-Viallion is an advanced AI-powered trading automation platform designed to optimize sophisticated investment strategies. Developed collaboratively between traders and industry experts, it converts manual processes into precise algorithmic execution.
+Viallion is an AI-powered trading automation platform designed to help traders and investment managers turn proven strategies into controlled, data-driven execution workflows.
 
-The platform serves investment teams handling large volumes of market data and executing trades in real-time, while minimizing emotional bias and maximizing consistency and scalability.
+The platform supports strategy automation, AI-assisted optimization, and real-time execution through broker-integrated systems. It helps investment teams handle large volumes of market data, reduce emotional bias, and operate with greater consistency, traceability, and scalability.
 
-## Starting point
+## The starting point
 
-Investment teams face persistent challenges maintaining consistency, control, and adaptability in dynamic markets. Manual trading strategies suffer from emotional biases, operational inefficiencies, and scalability limitations.
+Viallion's team was already supporting a sophisticated systematic trading platform, originally developed by Making Sense in an earlier engagement. As AI-assisted development tools became more capable, we identified an opportunity to help Viallion rethink its delivery process and accelerate how high-value initiatives moved from idea to production.
 
-A solution was needed to help teams evolve from manual processes to data-driven execution and intelligent automation, while ensuring comprehensive traceability and control.
+Some initiatives that naturally required longer development, validation, and release cycles could now be approached differently. By applying AI-assisted development to real delivery scenarios, Viallion could shorten validation cycles, support independent experimentation, and build internal ownership of a faster way of working.
 
-## Goal
+## The goal
 
-> Bring discipline and scale to trading operations.
+> Bringing new trading capabilities to market faster.
 
-The objective was to empower portfolio managers with a platform transforming high-level investment ideas into disciplined, algorithmic execution — enabling faster iteration, reduced operational burden, and improved performance across strategies.
+Our goal was to help Viallion move faster from new trading ideas to validated execution by applying AI-assisted development to its delivery process and creating a repeatable workflow the team could continue evolving independently.
 
-## Solution
+## What we did
 
-Developed within the Making Sense Innovation Lab, Viallion features a three-step automation engine:
+We worked with Viallion's engineering team through a hands-on enablement engagement grounded in the platform's existing architecture and delivery process. Because Making Sense had originally developed the platform, the engagement started with deep product and technical context, allowing us to focus Claude Code on the parts of the process with the highest impact on speed and validation.
 
-- **Strategy development** — expert-designed hypotheses, backtested with historical data using quantitative models, technical analysis, and AI-driven optimization.
-- **Intelligent execution** — fully automated trading via broker-integrated systems with AI-tuned parameters for asset-specific performance.
-- **Continuous optimization** — ongoing hypothesis testing guided by Sharpe, Sortino, CAGR, and Win Ratio metrics, deploying only top-performing models.
+The work focused on the moments that most affected delivery speed and validation: turning requirements into code, creating pull requests, testing changes, and configuring skills for Viallion's product context.
 
-**Tech stack**
+**Key initiatives**
 
-- Kubernetes for deployment orchestration
-- Python for critical business logic
-- Redis for ultra-fast data access
-- PostgreSQL for reliable storage
-- ReactJS for intuitive user experiences
+- AI-assisted development enablement
+- Development and validation workflow redesign
+- Code generation and PR creation practices
+- Automated testing support
+- Skills configuration for Viallion's context
+- Knowledge transfer for independent adoption
+
+## The tech stack
+
+To support Viallion's AI-assisted engineering workflow, the engagement centered on Claude Code, used across development, pull request creation, validation, and testing practices. Claude Design was also introduced for selected web and asset design needs.
+
+The broader environment included modern engineering tools and backend technologies that supported Viallion's product context and delivery workflow.
+
+**Tech stack:** Claude Code, GitHub, Python, FastAPI, PostgreSQL, Docker, Kubernetes.
 
 ## Results
 
-Viallion operates in live investment environments, powering Aconcagua Hedge Fund and supporting select private investors:
+After the enablement phase, Viallion's team continued applying AI-assisted development independently. Shorter delivery and validation loops now allow the team to evaluate more ideas, prioritize stronger opportunities, and bring product improvements to traders and investment managers sooner.
 
-- **Consistent performance** under market pressure and volatility
-- **Precise execution** with end-to-end traceability and strong risk control
-- **Reduced biases** through rule-based automation
-- **Scalability** enabling operations without proportional team growth
+- **From 2–3 months to 1 week:** initiatives that previously required two to three months to develop, validate, and release can now move in about one week.
+- **4× faster idea validation:** what previously required two full sprints can now be explored by individual team members in about five days.
+- **More ideas tested in parallel:** instead of moving through a sequential validation process, team members can now explore different theories across separate workstreams, allowing more product and business hypotheses to be evaluated at the same time.
+- **Independent adoption after enablement:** once the engagement was complete, Viallion continued using and refining the workflow autonomously, validating the knowledge transfer.
 
 ---
 
